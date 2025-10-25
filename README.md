@@ -5,7 +5,7 @@ This repository demonstrates a simple **Apache Kafka** setup showing how message
 ---
 
 ## ⚙️ Prerequisites
-- Apache Kafka (version 3.8.0 or similar)
+- Apache Kafka (version 3.8.0 or similar)   
 - Java installed and configured (`JAVA_HOME` set)
 - Kafka extracted to: `D:\kafka_2.13-3.8.0`
 
